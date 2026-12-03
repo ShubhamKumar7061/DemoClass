@@ -1,1 +1,1 @@
-Hi everyone this is our demo calss in cloud computing workshop.
+Hi everyone this is our demo class in cloud computing workshop.
