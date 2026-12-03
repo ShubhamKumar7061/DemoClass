@@ -34,3 +34,12 @@ jobs:
 
       - name: Run Python Tests
         run: pytest -v
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy Application
+        run: echo "Deploying build ${{ github.sha }}"
